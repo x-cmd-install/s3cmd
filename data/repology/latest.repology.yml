@@ -1,72 +1,3 @@
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: s3cmd
-  binnames:
-    - s3cmd
-  visiblename: s3cmd
-  version: 2.4.0
-  origversion: 2.4.0-3
-  status: newest
-  maintainers:
-    - matt@domsch.com
-    - locutusofborg@debian.org
-  categories:
-    - utils
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: s3cmd
-  binname: s3cmd
-  visiblename: s3cmd
-  version: 2.4.0
-  origversion: 2.4.0-5
-  status: newest
-  summary: A command line client for Amazon S3
-  licenses:
-    - GPL-2.0-only
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: s3cmd
-  binname: s3cmd
-  visiblename: s3cmd
-  version: 2.4.0
-  origversion: 2.4.0-5
-  status: newest
-  summary: A command line client for Amazon S3
-  licenses:
-    - GPL-2.0-only
-- repo: epel_7
-  srcname: s3cmd
-  visiblename: s3cmd
-  version: 2.3.0
-  origversion: 2.3.0-4.el7
-  status: outdated
-  summary: Tool for accessing Amazon Simple Storage Service
-  licenses:
-    - GPL-2.0-or-later
-  categories:
-    - Unspecified
-- repo: nix_stable_24_05
-  srcname: s3cmd
-  visiblename: s3cmd
-  version: 2.4.0
-  origversion: null
-  status: newest
-  summary: Command line tool for managing Amazon S3 and CloudFront services
-  maintainers:
-    - fallback-mnt-nix@repology
-  licenses:
-    - GPL-2.0-or-later
-- repo: nix_stable_24_11
-  srcname: s3cmd
-  visiblename: s3cmd
-  version: 2.4.0
-  origversion: null
-  status: newest
-  summary: Command line tool for managing Amazon S3 and CloudFront services
-  maintainers:
-    - fallback-mnt-nix@repology
-  licenses:
-    - GPL-2.0-or-later
 - repo: aix_osp
   srcname: s3cmd
   visiblename: s3cmd
@@ -216,6 +147,20 @@
     - michal@polanski.me
   licenses:
     - GPL-2.0-or-later
+- repo: debian_11
+  subrepo: bullseye/main
+  srcname: s3cmd
+  binnames:
+    - s3cmd
+  visiblename: s3cmd
+  version: 2.1.0
+  origversion: 2.1.0-2
+  status: outdated
+  maintainers:
+    - matt@domsch.com
+    - locutusofborg@debian.org
+  categories:
+    - utils
 - repo: alpine_3_21
   subrepo: community
   srcname: s3cmd
@@ -242,17 +187,6 @@
     - michal@polanski.me
   licenses:
     - GPL-2.0-or-later
-- repo: nix_stable_25_05
-  srcname: s3cmd
-  visiblename: s3cmd
-  version: 2.4.0
-  origversion: null
-  status: newest
-  summary: Command line tool for managing Amazon S3 and CloudFront services
-  maintainers:
-    - fallback-mnt-nix@repology
-  licenses:
-    - GPL-2.0-or-later
 - repo: alpine_3_22
   subrepo: community
   srcname: s3cmd
@@ -357,6 +291,20 @@
     - michal@polanski.me
   licenses:
     - GPL-2.0-or-later
+- repo: pureos_landing
+  subrepo: landing/main
+  srcname: s3cmd
+  binnames:
+    - s3cmd
+  visiblename: s3cmd
+  version: 2.4.0
+  origversion: 2.4.0-3
+  status: newest
+  maintainers:
+    - matt@domsch.com
+    - locutusofborg@debian.org
+  categories:
+    - utils
 - repo: alpine_3_25
   subrepo: community
   srcname: s3cmd
@@ -381,17 +329,6 @@
   summary: Command-line tool for managing Amazon S3 and CloudFront services (documentation)
   maintainers:
     - michal@polanski.me
-  licenses:
-    - GPL-2.0-or-later
-- repo: nix_stable_25_11
-  srcname: s3cmd
-  visiblename: s3cmd
-  version: 2.4.0
-  origversion: null
-  status: newest
-  summary: Command line tool for managing Amazon S3 and CloudFront services
-  maintainers:
-    - fallback-mnt-nix@repology
   licenses:
     - GPL-2.0-or-later
 - repo: alpine_3_25
@@ -520,14 +457,14 @@
   summary: Command line tool for managing Amazon S3 and CloudFront services
   licenses:
     - GPL-2+
-- repo: debian_11
-  subrepo: bullseye/main
+- repo: raspbian_oldstable
+  subrepo: main
   srcname: s3cmd
   binnames:
     - s3cmd
   visiblename: s3cmd
-  version: 2.1.0
-  origversion: 2.1.0-2
+  version: 2.3.0
+  origversion: 2.3.0-1
   status: outdated
   maintainers:
     - matt@domsch.com
@@ -618,6 +555,31 @@
     - locutusofborg@debian.org
   categories:
     - utils
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: s3cmd
+  binnames:
+    - s3cmd
+  visiblename: s3cmd
+  version: 2.4.0
+  origversion: 2.4.0-3
+  status: newest
+  maintainers:
+    - matt@domsch.com
+    - locutusofborg@debian.org
+  categories:
+    - utils
+- repo: epel_7
+  srcname: s3cmd
+  visiblename: s3cmd
+  version: 2.3.0
+  origversion: 2.3.0-4.el7
+  status: outdated
+  summary: Tool for accessing Amazon Simple Storage Service
+  licenses:
+    - GPL-2.0-or-later
+  categories:
+    - Unspecified
 - repo: epel_8
   srcname: s3cmd
   visiblename: s3cmd
@@ -871,6 +833,34 @@
     - GPL-2
   categories:
     - net-misc
+- repo: raspbian_stable
+  subrepo: main
+  srcname: s3cmd
+  binnames:
+    - s3cmd
+  visiblename: s3cmd
+  version: 2.4.0
+  origversion: 2.4.0-3
+  status: newest
+  maintainers:
+    - matt@domsch.com
+    - locutusofborg@debian.org
+  categories:
+    - utils
+- repo: raspbian_testing
+  subrepo: main
+  srcname: s3cmd
+  binnames:
+    - s3cmd
+  visiblename: s3cmd
+  version: 2.4.0
+  origversion: 2.4.0-3
+  status: newest
+  maintainers:
+    - matt@domsch.com
+    - locutusofborg@debian.org
+  categories:
+    - utils
 - repo: liguros_develop
   srcname: net-misc/s3cmd
   visiblename: net-misc/s3cmd
@@ -909,7 +899,29 @@
   summary: A command line client for Amazon S3
   licenses:
     - GPL-2.0-only
-- repo: nix_stable_26_05
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: s3cmd
+  binname: s3cmd
+  visiblename: s3cmd
+  version: 2.4.0
+  origversion: 2.4.0-5
+  status: newest
+  summary: A command line client for Amazon S3
+  licenses:
+    - GPL-2.0-only
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: s3cmd
+  binname: s3cmd
+  visiblename: s3cmd
+  version: 2.4.0
+  origversion: 2.4.0-5
+  status: newest
+  summary: A command line client for Amazon S3
+  licenses:
+    - GPL-2.0-only
+- repo: nix_stable_24_05
   srcname: s3cmd
   visiblename: s3cmd
   version: 2.4.0
@@ -920,17 +932,48 @@
     - fallback-mnt-nix@repology
   licenses:
     - GPL-2.0-or-later
-- repo: void_x86_64
-  subrepo: x86_64
+- repo: nix_stable_24_11
   srcname: s3cmd
-  binname: s3cmd
   visiblename: s3cmd
   version: 2.4.0
-  origversion: 2.4.0_3
+  origversion: null
   status: newest
-  summary: Command line tool for Amazon S3
+  summary: Command line tool for managing Amazon S3 and CloudFront services
   maintainers:
-    - duncaen@voidlinux.org
+    - fallback-mnt-nix@repology
+  licenses:
+    - GPL-2.0-or-later
+- repo: nix_stable_25_05
+  srcname: s3cmd
+  visiblename: s3cmd
+  version: 2.4.0
+  origversion: null
+  status: newest
+  summary: Command line tool for managing Amazon S3 and CloudFront services
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - GPL-2.0-or-later
+- repo: nix_stable_25_11
+  srcname: s3cmd
+  visiblename: s3cmd
+  version: 2.4.0
+  origversion: null
+  status: newest
+  summary: Command line tool for managing Amazon S3 and CloudFront services
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - GPL-2.0-or-later
+- repo: nix_stable_26_05
+  srcname: s3cmd
+  visiblename: s3cmd
+  version: 2.4.0
+  origversion: null
+  status: newest
+  summary: Command line tool for managing Amazon S3 and CloudFront services
+  maintainers:
+    - fallback-mnt-nix@repology
   licenses:
     - GPL-2.0-or-later
 - repo: nix_stable_26_11
@@ -984,7 +1027,7 @@
   categories:
     - utils
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: s3cmd
   binnames:
     - s3cmd
@@ -998,7 +1041,7 @@
   categories:
     - utils
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: s3cmd
   binnames:
     - s3cmd
@@ -1031,70 +1074,6 @@
     - locutusofborg@debian.org
   categories:
     - utils
-- repo: pureos_landing
-  subrepo: landing/main
-  srcname: s3cmd
-  binnames:
-    - s3cmd
-  visiblename: s3cmd
-  version: 2.4.0
-  origversion: 2.4.0-3
-  status: newest
-  maintainers:
-    - matt@domsch.com
-    - locutusofborg@debian.org
-  categories:
-    - utils
-- repo: raspbian_oldstable
-  subrepo: main
-  srcname: s3cmd
-  binnames:
-    - s3cmd
-  visiblename: s3cmd
-  version: 2.3.0
-  origversion: 2.3.0-1
-  status: outdated
-  maintainers:
-    - matt@domsch.com
-    - locutusofborg@debian.org
-  categories:
-    - utils
-- repo: raspbian_stable
-  subrepo: main
-  srcname: s3cmd
-  binnames:
-    - s3cmd
-  visiblename: s3cmd
-  version: 2.4.0
-  origversion: 2.4.0-3
-  status: newest
-  maintainers:
-    - matt@domsch.com
-    - locutusofborg@debian.org
-  categories:
-    - utils
-- repo: raspbian_testing
-  subrepo: main
-  srcname: s3cmd
-  binnames:
-    - s3cmd
-  visiblename: s3cmd
-  version: 2.4.0
-  origversion: 2.4.0-3
-  status: newest
-  maintainers:
-    - matt@domsch.com
-    - locutusofborg@debian.org
-  categories:
-    - utils
-- repo: slackbuilds
-  srcname: python/s3cmd
-  visiblename: python/s3cmd
-  version: 2.0.2
-  origversion: null
-  status: outdated
-  categories:
-    - python
 - repo: t2
   srcname: s3cmd
   visiblename: s3cmd
@@ -1276,3 +1255,29 @@
     - locutusofborg@debian.org
   categories:
     - universe/admin
+- repo: vaur
+  srcname: s3cmd-git
+  binname: s3cmd-git
+  visiblename: s3cmd-git
+  version: 2.1.0.r88.g27d8fb0
+  origversion: 2.1.0.r88.g27d8fb0-1
+  status: rolling
+  summary: A command line client for Amazon S3 (development version)
+  maintainers:
+    - yar@aur
+    - alex19ep@aur
+  licenses:
+    - GPL2
+- repo: void_x86_64
+  subrepo: x86_64
+  srcname: s3cmd
+  binname: s3cmd
+  visiblename: s3cmd
+  version: 2.4.0
+  origversion: 2.4.0_3
+  status: newest
+  summary: Command line tool for Amazon S3
+  maintainers:
+    - duncaen@voidlinux.org
+  licenses:
+    - GPL-2.0-or-later
